@@ -1,20 +1,20 @@
 {
-  "name": "prismalog",
-  "package": "prismalog",
-  "version": "1.0.0",
-  "title": "مكتبة prismalog — مكتبة prismalog للغة APL للغة APL",
-  "description": "مكتبة prismalog للغة APL. كلمات عربية للغة APL تلف حزمة prismalog.",
-  "entry": "prismalog_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "prismalog"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "prismalog"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-prismalog"
+ "name": "prismalog",
+ "package": "prismalog",
+ "version": "1.0.0",
+ "title": "مكتبة prismalog للغة APL",
+ "description": "مكتبة prismalog للغة APL. كلمات عربية للغة APL تلف حزمة prismalog.",
+ "entry": "prismalog_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "prismalog"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "prismalog"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-prismalog"
 }
